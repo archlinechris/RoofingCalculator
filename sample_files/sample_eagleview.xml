@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sample EagleView-style roofing measurement report.
+  Upload this file to RoofCalc Pro to try the XML import feature.
+-->
+<RoofReport>
+
+  <ProjectInfo>
+    <Name>Smith Residence</Name>
+    <Street>123 Main Street</Street>
+    <City>Springfield</City>
+    <State>IL</State>
+    <Zip>62701</Zip>
+    <ReportDate>2024-03-15</ReportDate>
+    <CompanyName>EagleView Technologies</CompanyName>
+  </ProjectInfo>
+
+  <Measurements>
+    <TotalArea unit="sqft">2847</TotalArea>
+    <TotalSquares>28.47</TotalSquares>
+    <PredominantPitch>6/12</PredominantPitch>
+    <SuggestedWasteFactor>12</SuggestedWasteFactor>
+
+    <!-- Linear measurements in feet -->
+    <Ridges unit="ft">45</Ridges>
+    <Hips unit="ft">62</Hips>
+    <Valleys unit="ft">38</Valleys>
+    <Rakes unit="ft">124</Rakes>
+    <Eaves unit="ft">118</Eaves>
+    <Flashing unit="ft">24</Flashing>
+    <StepFlashing unit="ft">36</StepFlashing>
+
+    <AreaByPitch>
+      <PitchArea pitch="6/12" area="1923"/>
+      <PitchArea pitch="4/12" area="924"/>
+    </AreaByPitch>
+  </Measurements>
+
+</RoofReport>
