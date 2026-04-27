@@ -10,14 +10,31 @@ Upload a PDF or XML roofing measurement report (EagleView, Hover, RoofScope, etc
 - **Editable fields** — every extracted measurement can be corrected before calculating
 - **Print-ready results** — formatted material order table with calculation notes
 
-## Quick Start
+## Deploy for Non-Technical Users (Netlify — free, no account needed)
+
+1. Go to **[netlify.com/drop](https://netlify.com/drop)**
+2. Drag this entire project folder onto the page
+3. Netlify gives you a public URL like `https://random-name.netlify.app`
+4. Share that URL — users just open it in any browser, no install required
+
+To use a custom domain or keep the URL stable, create a free Netlify account and connect this GitHub repo.
+
+## Deploy via GitHub Pages
+
+1. Push this repo to GitHub
+2. Go to **Settings → Pages → Source → Deploy from branch**
+3. Select `main` branch, root folder (`/`)
+4. GitHub publishes it at `https://your-username.github.io/RoofingCalculator/`
+
+## Run Locally (optional — for developers)
+
+Open `index.html` directly in a browser **or** serve it with any static file server:
 
 ```bash
-pip install -r requirements.txt
-./run.sh          # opens at http://localhost:8000
+python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
-Or specify a port: `./run.sh 8080`
+The Python FastAPI server (`app/` folder, `./run.sh`) is still available if you prefer the local server version.
 
 ## File Formats Supported
 
